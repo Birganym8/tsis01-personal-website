@@ -1,0 +1,57 @@
+classDiagram
+    class HTMLPage {
+      +String lang
+      +String title
+      +String metaDescription
+      +header()
+      +main()
+      +footer()
+    }
+    class IndexPage
+    class EducationPage
+    class ProjectsPage
+    class AboutPage
+    class ContactPage
+    class NotFoundPage
+    class I18N {
+      <<i18n.js>>
+      +Dictionary kk
+      +Dictionary ru
+      +Dictionary en
+    }
+    class MainJS {
+      <<main.js>>
+      -Array SUPPORTED
+      -String DEFAULT_LANG
+      +langFromUrl()
+      +getStoredLang()
+      +storeLang(lang)
+      +applyLang(lang)
+      +initMobileMenu()
+      +validate(form)
+      +initFadeIn()
+    }
+    class StyleCSS {
+      <<style.css>>
+      +responsiveLayout()
+      +focusStyles()
+      +reducedMotion()
+    }
+    class Htaccess {
+      <<.htaccess>>
+      +charsetUTF8()
+      +errorDocument404()
+      +httpsRedirect()
+      +securityHeaders()
+    }
+    HTMLPage <|-- IndexPage
+    HTMLPage <|-- EducationPage
+    HTMLPage <|-- ProjectsPage
+    HTMLPage <|-- AboutPage
+    HTMLPage <|-- ContactPage
+    HTMLPage <|-- NotFoundPage
+    HTMLPage ..> StyleCSS : uses
+    HTMLPage ..> MainJS : loads
+    HTMLPage ..> I18N : loads
+    MainJS --> I18N : reads texts
+    Htaccess ..> NotFoundPage : serves on 404

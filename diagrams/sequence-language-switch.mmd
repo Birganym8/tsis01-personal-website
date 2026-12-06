@@ -1,0 +1,23 @@
+sequenceDiagram
+    title Sequence diagram - switching the language (US-02)
+    actor V as Visitor
+    participant B as Browser (page)
+    participant M as main.js
+    participant D as i18n.js (window.I18N)
+    participant L as localStorage
+    V->>B: open education.html
+    B->>M: DOMContentLoaded
+    M->>M: langFromUrl() reads ?lang=
+    alt no ?lang in URL
+        M->>L: getItem("site-lang") inside try/catch
+        L-->>M: saved language or null
+    end
+    M->>D: getDict(lang) (default "kk")
+    D-->>M: dictionary object
+    M->>B: set html lang, replace data-i18n texts, title, meta description
+    V->>B: click "РУС"
+    B->>M: click event on .lang-btn
+    M->>L: setItem("site-lang", "ru") inside try/catch
+    M->>D: getDict("ru")
+    M->>B: re-render texts, aria-pressed="true" on РУС
+    Note over V,B: Visitor stays on the same page

@@ -1,0 +1,17 @@
+flowchart LR
+    V([Visitor])
+    O([Owner - student])
+    subgraph Site[Personal website - static, InfinityFree]
+      UC1([UC-01 View home introduction])
+      UC2([UC-02 Switch language kk/ru/en])
+      UC3([UC-03 Browse education and subjects])
+      UC4([UC-04 View projects])
+      UC5([UC-05 Read hobbies, club, plans])
+      UC6([UC-06 Write message via contact form])
+      UC7([UC-07 Validate form input])
+      UC8([UC-08 Read privacy statement])
+      UC9([UC-09 Update content in i18n.js and redeploy])
+    end
+    V --- UC1 & UC2 & UC3 & UC4 & UC5 & UC6 & UC8
+    UC6 -. include .-> UC7
+    O --- UC9
