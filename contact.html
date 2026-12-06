@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Byrganym Kazhybay</title>
+  <meta name="description" id="meta-description" content="Email and a short contact form to reach Byrganym Kazhybay.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg class="scribble" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <path d="M3 20 C 6 8, 12 6, 14 10 C 16 14, 10 17, 12 20 C 14 23, 20 18, 23 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span data-i18n="brand">Byrganym Kazhybay</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="menuOpen" data-i18n-attr="aria-label">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+          <path d="M3 6 h16 M3 11 h16 M3 16 h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n="aria.navLabel" data-i18n-attr="aria-label">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <noscript><style>.lang-switch{display:none}</style></noscript>
+
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n="aria.langLabel" data-i18n-attr="aria-label">
+        <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">ҚАЗ</button>
+        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="main">
+    <h1 data-i18n="contact.h1">Contact</h1>
+    <p class="lead" data-i18n="contact.intro">If you have a question, feedback or an offer — write to me.</p>
+
+    <section class="section" aria-labelledby="email-title">
+      <h2 id="email-title" data-i18n="contact.emailTitle">Email</h2>
+      <div class="card">
+        <p data-i18n="contact.emailNote">The fastest way to reach me:</p>
+        <p><a class="lead" href="mailto:b.kazhybay@kbtu.kz">b.kazhybay@kbtu.kz</a></p>
+        <a class="btn btn-primary" href="mailto:b.kazhybay@kbtu.kz" data-i18n="contact.writeDirect">Write an email</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-title">
+      <h2 id="form-title" data-i18n="contact.formTitle">Contact form</h2>
+      <div class="card">
+        <p class="muted" data-i18n="contact.formIntro">When you submit the form, your own mail app opens with a ready-made message. You send the email yourself; nothing is stored anywhere.</p>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="cf-name" data-i18n="contact.fName">Your name</label>
+            <input type="text" id="cf-name" name="name" autocomplete="name" maxlength="100" required>
+            <p class="field-error" id="cf-name-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="cf-email" data-i18n="contact.fEmail">Your email address</label>
+            <input type="email" id="cf-email" name="email" autocomplete="email" maxlength="254" required>
+            <p class="field-error" id="cf-email-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="cf-message" data-i18n="contact.fMessage">Message</label>
+            <textarea id="cf-message" name="message" maxlength="2000" required></textarea>
+            <p class="field-error" id="cf-message-error" aria-live="polite"></p>
+          </div>
+
+          <div>
+            <button class="btn btn-primary" type="submit" data-i18n="contact.fSend">Compose email</button>
+          </div>
+
+          <p class="form-status" id="form-status" role="status" hidden data-i18n="contact.successNote">Your mail app has opened. If nothing happened, write to the address above yourself.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="privacy-title">
+      <h2 id="privacy-title" data-i18n="contact.privacyTitle">Privacy in short</h2>
+      <div class="card">
+        <ul>
+          <li data-i18n="contact.privacy1">I do not publish my phone number or home address.</li>
+          <li data-i18n="contact.privacy2">This site has no tracking and no cookies.</li>
+          <li data-i18n="contact.privacy3">The form does not send data to any server — the email is created only in your own mail app.</li>
+          <li data-i18n="contact.privacy4">The site's font (Inter) is loaded from Google Fonts servers.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span data-i18n="footer.made">Personal portfolio website. Last updated 2026.</span>
+      <a href="index.html" data-i18n="footer.backHome">Back to the home page</a>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js?v=8"></script>
+  <script src="js/main.js?v=8"></script>
+</body>
+</html>

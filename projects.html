@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Byrganym Kazhybay</title>
+  <meta name="description" id="meta-description" content="Course projects: a campus room availability web app and this personal portfolio website.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg class="scribble" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <path d="M3 20 C 6 8, 12 6, 14 10 C 16 14, 10 17, 12 20 C 14 23, 20 18, 23 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span data-i18n="brand">Byrganym Kazhybay</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="menuOpen" data-i18n-attr="aria-label">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+          <path d="M3 6 h16 M3 11 h16 M3 16 h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n="aria.navLabel" data-i18n-attr="aria-label">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="projects.html" aria-current="page" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <noscript><style>.lang-switch{display:none}</style></noscript>
+
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n="aria.langLabel" data-i18n-attr="aria-label">
+        <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">ҚАЗ</button>
+        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="main">
+    <h1 data-i18n="projects.h1">Projects</h1>
+    <p class="lead" data-i18n="projects.intro">These are the two course projects I have built and finished.</p>
+
+    <section class="section" aria-labelledby="proj1-title">
+      <article class="card fade-in">
+        <h2 id="proj1-title" data-i18n="projects.p1t">Smart Campus Room Availability Checker</h2>
+        <p class="meta-line" data-i18n="projects.p1meta">Web app · Software Engineering course project</p>
+        <p data-i18n="projects.p1d">A web application that shows which campus study rooms are free right now. Built on Bolt.new during the Software Engineering course.</p>
+        <ul class="tag-row">
+          <li class="tag" data-i18n="projects.p1tag1">Web app</li>
+          <li class="tag" data-i18n="projects.p1tag2">Bolt.new</li>
+          <li class="tag" data-i18n="projects.p1tag3">Course project</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="proj2-title">
+      <article class="card fade-in">
+        <h2 id="proj2-title" data-i18n="projects.p2t">This personal website</h2>
+        <p class="meta-line" data-i18n="projects.p2meta">Website · TSIS #01</p>
+        <p data-i18n="projects.p2d">A personal portfolio site that works in three languages (Kazakh, Russian, English). Written in plain HTML, CSS and JavaScript with no build step.</p>
+        <ul class="tag-row">
+          <li class="tag" data-i18n="projects.p2tag1">HTML / CSS / JS</li>
+          <li class="tag" data-i18n="projects.p2tag2">3 languages</li>
+          <li class="tag" data-i18n="projects.p2tag3">TSIS #01</li>
+        </ul>
+      </article>
+    </section>
+
+    <p class="muted" data-i18n="projects.note">These projects are part of my coursework; the site shows their current state.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span data-i18n="footer.made">Personal portfolio website. Last updated 2026.</span>
+      <a href="index.html" data-i18n="footer.backHome">Back to the home page</a>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js?v=8"></script>
+  <script src="js/main.js?v=8"></script>
+</body>
+</html>

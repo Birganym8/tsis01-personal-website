@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Byrganym Kazhybay</title>
+  <meta name="description" id="meta-description" content="Drawing, handicrafts, the Shade drawing club and future plans.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg class="scribble" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <path d="M3 20 C 6 8, 12 6, 14 10 C 16 14, 10 17, 12 20 C 14 23, 20 18, 23 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span data-i18n="brand">Byrganym Kazhybay</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="menuOpen" data-i18n-attr="aria-label">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+          <path d="M3 6 h16 M3 11 h16 M3 16 h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n="aria.navLabel" data-i18n-attr="aria-label">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="about.html" aria-current="page" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <noscript><style>.lang-switch{display:none}</style></noscript>
+
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n="aria.langLabel" data-i18n-attr="aria-label">
+        <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">ҚАЗ</button>
+        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">ENG</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="main">
+    <h1 data-i18n="about.h1">About me</h1>
+
+    <section class="section" aria-labelledby="hobbies-title">
+      <h2 id="hobbies-title" data-i18n="about.hobbiesTitle">Hobbies</h2>
+      <article class="card fade-in">
+        <h3 data-i18n="about.h1t">Drawing</h3>
+        <p data-i18n="about.h1d">Drawing is my favourite way to relax and express ideas; I also use it to sketch interface ideas.</p>
+      </article>
+      <article class="card fade-in">
+        <h3 data-i18n="about.h2t">Handicrafts</h3>
+        <p data-i18n="about.h2d">I enjoy making small handmade items and decorations.</p>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="extra-title">
+      <h2 id="extra-title" data-i18n="about.extraTitle">Student life</h2>
+      <article class="card fade-in">
+        <h3 data-i18n="about.e1t">The "Shade" drawing club at KBTU</h3>
+        <p data-i18n="about.e1d">I am an active member: we draw together, share techniques and discuss each other's work.</p>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="ach-title">
+      <h2 id="ach-title" data-i18n="about.achTitle">Achievements</h2>
+      <article class="card fade-in">
+        <h3 data-i18n="about.a1t">Completed the core programming and mathematics track</h3>
+        <p data-i18n="about.a1d">Completed the core programming and mathematics subjects of my programme: programming, algorithms, databases, calculus, linear algebra and statistics.</p>
+      </article>
+      <article class="card fade-in">
+        <h3 data-i18n="about.a2t">Built two course projects</h3>
+        <p data-i18n="about.a2d">Built the Smart Campus Room Availability Checker and this three-language website.</p>
+      </article>
+      <article class="card fade-in">
+        <h3 data-i18n="about.a3t">Active member of the Shade drawing club</h3>
+        <p data-i18n="about.a3d">Regularly take part in the sessions and meetings of the Shade drawing club.</p>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="plans-title">
+      <h2 id="plans-title" data-i18n="about.planTitle">Future plans</h2>
+      <div class="card">
+        <p style="margin: 0;" data-i18n="about.planText">I want to work in IT. I am interested in frontend development and UI/UX design — the place where drawing skills meet programming. I also plan to take the UI/UX Design elective (INFT4244) to develop in this direction.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span data-i18n="footer.made">Personal portfolio website. Last updated 2026.</span>
+      <a href="index.html" data-i18n="footer.backHome">Back to the home page</a>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js?v=8"></script>
+  <script src="js/main.js?v=8"></script>
+</body>
+</html>
