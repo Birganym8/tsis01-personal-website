@@ -1,0 +1,9 @@
+{
+  "name": "byrganym-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trilingual static portfolio site (preview server only - not needed on InfinityFree).",
+  "scripts": {
+    "dev": "node dev-server.js"
+  }
+}
